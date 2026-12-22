@@ -21,7 +21,7 @@ To hand the entry in the way the grader does:
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-That copies `game/` and `screenshots/` into `out/` and writes `out/dossier.json` with the vendored make.fun library in `vendor/makefun-game.ts` (unchanged from the competition kit).
+That copies `game/` and `screenshots/` into `out/` and writes `out/dossier.json` with the vendored make.fun library in `vendor/makefun-game.ts` (unchanged from the competition kit). The four screenshots also ship as base64 text under `screenshots-b64/`; if `screenshots/` is absent, `main.ts` decodes them back into the identical JPEG captures, so the dossier is the same either way.
 
 ## How it plays
 
