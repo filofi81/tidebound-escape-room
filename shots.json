@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg", "how": "open game/index.html, title screen" },
+  { "name": "2-logbook.jpg", "how": "start, click the keeper's logbook on the desk" },
+  { "name": "3-lamplight.jpg", "how": "drawer keypad 2147, take brass key and fuse, seat fuse, light the lamp" },
+  { "name": "4-escaped.jpg", "how": "painting aside, dials 3-8-1, iron key and crank, padlock, chain, crank x3" }
+]
